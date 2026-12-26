@@ -1,0 +1,53 @@
+BloomLedge Privacy Policy
+
+Last updated December 26, 2026
+Applies to BloomLedge for macOS
+
+You can grow a garden on your Mac without creating a BloomLedge account. The garden uses simulated weather by default. We do not run a cloud service for your garden, sell personal information, display ads in the app, or use third-party analytics to track you across apps or websites.
+
+1. What stays on your Mac
+
+To reopen your garden where you left it, BloomLedge saves plant names, growth and care records, seeds and supplies, notes, bloom photos, desktop positions, display identifiers, saved layouts, language and preferences on your Mac. If you use city forecasts, your selected city and a forecast cache are also stored locally.
+
+BloomLedge responds locally to pointer position, changes to displays and desktop spaces, screen locking and sleep. This lets it show the care tools when you hover, adjust where plants appear and slow growth while you are away. Bloom photos are rendered from the plant and its pot. They do not capture your screen or other windows.
+
+2. Optional city forecasts
+
+Simulated weather does not request online forecasts. City search runs locally, and BloomLedge does not request access to your Mac’s location. If you select a city and apply the change, BloomLedge periodically requests forecasts from the Norwegian Meteorological Institute (MET Norway) over HTTPS. The forecast affects light, rain and water use in your garden. You can choose any supported city, regardless of where you are.
+
+Requests include the selected city’s latitude and longitude rounded to two decimal places and technical information such as the app identifier and version. MET Norway receives and logs your network IP address and the requested coordinates. Its API access logs are stored in Oslo, Norway. Requests do not include plant names, notes, photos or garden files.
+
+To stop future forecast requests, open Garden Weather, select Simulated and apply the change. You can keep caring for your plants. Restoring a backup containing a city selection may resume requests for that city. MET Norway manages and retains existing logs under its own policies.
+
+MET Norway privacy policy  https://www.met.no/en/About-us/privacy
+Weather service terms  https://api.met.no/doc/TermsOfService
+
+3. Notifications and opening at login
+
+If you enable watering alerts, BloomLedge uses local macOS notifications. Previews may show names you have given your plants. Turn reminders off in the app or adjust permissions and previews under Notifications in System Settings. You can also turn off opening at login in the app or in macOS Login Items.
+
+4. Purchases and restores
+
+BloomLedge Pro is a one-time purchase. Apple handles payment and purchase restoration. BloomLedge uses StoreKit to verify transactions and entitlements on your Mac and determine whether to unlock Pro. We do not receive your payment card number or Apple Account password. Restoring a purchase does not transfer or restore your garden.
+
+Apple privacy policy  https://www.apple.com/legal/privacy/
+
+5. Backups, exports and sharing
+
+You choose where to save garden backups and plant images. Backups may contain notes, photos and the selected city. BloomLedge does not encrypt backup files. Keep them in a safe place. When you choose to share a picture, the app passes that image to the sharing service you select. If you use cloud storage, system backups or other services, those services manage their copies under their own policies.
+
+6. Retention and deletion
+
+Your garden stays on this Mac between sessions until you replace it or delete the relevant data. Hiding a plant or moving it into Storage keeps its records. You can rename plants, clear notes, delete saved layouts and export a backup in the app.
+
+To remove your local garden and album, first decide whether to keep a backup. Quit BloomLedge completely. In Finder, choose Go → Go to Folder and enter the path below. Check that this is your BloomLedge garden before moving that folder to the Trash.
+
+~/Library/Containers/com.Silver.GrowPlant/Data/Library/Application Support/GrowPlant
+
+The next launch creates a new garden. This does not cancel Pro or remove system preferences, exported files, external backups, provider logs or Apple transaction records. Manage those separately. We have no server copy of your garden and cannot remotely read, recover or delete it.
+
+7. Contact and policy updates
+
+For privacy questions or requests to access, correct or delete information you sent us, use the App Support link on the BloomLedge Mac App Store product page. Please share only the details needed to resolve your request. Avoid sending full garden backups, payment credentials or unredacted personal screenshots. We use information you send only to handle your request and meet applicable legal obligations. We retain it only as long as those purposes require.
+
+If our data practices change, we will update this page and its date. Where new permission is required, we will ask before enabling the relevant feature.
