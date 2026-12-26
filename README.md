@@ -1,42 +1,41 @@
 # BloomLedge
 
-BloomLedge Support
+BloomLedge lets you grow a little garden on your Mac desktop. Water a plant, watch a morning glory climb the edge of your screen, and save seeds from your harvest.
 
-I can’t find my plant
-Open the garden from the Dock or menu bar and select the plant. Check that it is on the desktop, not hidden or in Storage. If you disconnected a display, press Option-Command-0 to preview a move back into view. You can undo the move. Pinned plants hide while another app is in full screen.
+[中文支持](#中文支持)
 
-When should I water?
-A drop appears next to the pot at 20% moisture. Click it to water, or hover over the pot and use the toolbar. Plants survive dry spells. After watering, keep the soil moist and damaged leaves will gradually recover.
+## Support
 
-Why did growth pause?
-Closing the garden window leaves plants growing on your desktop. Locking your Mac or putting it to sleep slows growth. Quitting BloomLedge pauses growth and water use. Moving a plant into Storage also pauses care until you bring it back.
+For help, feedback, or privacy requests, email [imporvbnhiem@icloud.com](mailto:imporvbnhiem@icloud.com).
 
-Moving to a new Mac or restoring a purchase
-On your old Mac, press Command-B in the garden to export a backup. Make sure the file was saved. On the new Mac, use the Apple Account that made the purchase and press Command-4 to restore Pro. Press Command-B to preview and import your garden separately. Importing replaces the current garden on that Mac. Back it up first if you want to keep it.
+If something went wrong, tell us what you tried, what you expected, and what happened. You’ll find your BloomLedge version under **Help → Privacy & Support** and your macOS version under **Apple menu → About This Mac**.
 
-Turning off online weather or notifications
-Open Garden weather, select Simulated and apply the change. To disable system alerts, open Notifications in macOS System Settings. Desktop water drops will still work.
+Please crop or blur private details in screenshots. Keep garden backups, personal photos, and purchase receipts out of public issues.
 
-More help
-In the garden, press Shift-Command-/ to search the guide or Option-Command-/ for Privacy & Support. When contacting support, include your BloomLedge and macOS versions, what you did, and what you expected and saw. Redact personal information. Please do not send full garden backups or payment credentials.
+- **Getting started** — Click the blue drop beside your morning glory to water it. Drag the pot anywhere on your desktop. To grow something from seed, open the garden and choose **Add plant**.
+- **Plant care** — Water again when the drop returns. Your plants keep growing when you close the garden window. Quitting BloomLedge pauses growth and water use.
+- **Missing a plant?** Check whether it’s hidden or in Storage. If you disconnected a display, select the plant in the garden and press **⌥⌘0** to preview a new spot on your screen.
+- **Moving to a new Mac** — Use **⌘B** to back up your garden on the old Mac and restore it on the new one. Restoring replaces the current garden, so back it up first. If you own Pro, sign in with the Apple Account you used to buy it and choose **⌘4 → Restore purchases** before importing your garden.
+- **Privacy** — Your garden, notes, and photos stay on your Mac. Weather is simulated by default. Open **Help → Privacy & Support** to learn how optional city forecasts work.
+- **More help** — Open **Help → BloomLedge User Guide** and press **⌘F** to search for a feature or a step-by-step tutorial.
 
+[Privacy Policy](https://github.com/bbdhx/BloomLedge/blob/main/BloomLedge-Privacy-Policy-en.txt) · [Apple Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
-BloomLedge 支持
+## 中文支持
 
-桌面上的花盆不见了
-从 Dock 或菜单栏打开花园，选中那盆植物。先确认它已放在桌面上，且没有暂时隐藏。拔掉显示器后找不到花盆时，按 ⌥⌘0 预览移回的位置，确认后仍可撤销。其他应用全屏时，置顶的植物会暂时隐藏。
+BloomLedge 把你的 Mac 桌面变成一座小花园。给植物浇浇水，看牵牛花沿着屏幕边缘攀爬，等果实成熟，再留几粒种子种下。
 
-什么时候需要浇水
-土壤水分降到 20% 时，花盆旁会出现水滴，点一下即可补水。也可以将鼠标移到花盆旁，通过工具栏浇水。缺水的植物不会枯死。补水后，保持土壤湿润，受损的叶片会逐步恢复。
+如需使用帮助、反馈问题或提出隐私请求，请发邮件至 [imporvbnhiem@icloud.com](mailto:imporvbnhiem@icloud.com)。
 
-为什么退出后没有生长
-关闭花园窗口后，桌面植物照常生长。锁屏或休眠时会放慢，完全退出应用会暂停生长和耗水。收进收藏室也会暂停养护，随时可以放回。
+反馈问题时，请说明操作步骤、预期结果和实际现象。你可以在「帮助 → 隐私与支持」查看 BloomLedge 版本，在「苹果菜单 → 关于本机」查看 macOS 版本。
 
-换电脑和恢复购买
-先在旧 Mac 的花园中按 ⌘B，导出备份并确认文件已保存。在新 Mac 上使用原购买 Apple 账户，按 ⌘4 恢复 Pro，再按 ⌘B 预览并导入花园。确认导入会替换新 Mac 上的当前花园，请先备份需要保留的进度。恢复购买和恢复花园是两个独立步骤。
+发送截图前，请裁掉或遮盖私人信息。请勿在公开讨论中上传花园备份、私人照片或购买凭证。
 
-如何关闭在线天气或提醒
-在「花园天气」中选择「本地模拟」并应用。系统提醒可在 macOS「系统设置」的「通知」中关闭，桌面水滴仍可使用。
+- **开始使用**　点一下牵牛花盆旁的蓝色水滴，浇下第一壶水。拖动花盆，把它放到桌面上喜欢的位置。想从种子开始养，可以打开花园，选择「添加植物」。
+- **日常养护**　等水滴再次出现时再浇水。关掉花园窗口后，植物仍会生长。完全退出 BloomLedge 后，生长和耗水都会暂停。
+- **找回花盆**　先检查植物是否已隐藏或收进收藏室。如果拔掉外接显示器后找不到花盆，在花园选中这盆植物，按 **⌥⌘0** 预览移回屏幕的位置。
+- **换机与恢复**　在旧 Mac 上按 **⌘B** 备份花园，在新 Mac 上按 **⌘B** 恢复。恢复会替换当前花园，如需保留，请先备份。已购买 Pro 的用户，请在导入花园前用原购买账户登录，按 **⌘4** 选择「恢复购买」。
+- **隐私**　花园、手记和照片保存在这台 Mac 上。天气默认在本机模拟。你可以在「帮助 → 隐私与支持」了解启用城市天气后会使用哪些数据。
+- **更多帮助**　打开「帮助 → BloomLedge 使用手册」，按 **⌘F** 搜索功能或分步教程。
 
-更多帮助
-在花园按 ⇧⌘/ 搜索手册，或按 ⌥⌘/ 打开「隐私与支持」。联系支持时，请说明 BloomLedge 版本、macOS 版本、操作步骤以及预期和实际结果。请隐去私人信息，不要发送完整花园备份或付款凭据。
+[隐私政策（英文）](https://github.com/bbdhx/BloomLedge/blob/main/BloomLedge-Privacy-Policy-en.txt) · [Apple 标准最终用户许可协议](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
